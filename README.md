@@ -95,7 +95,7 @@ Liberty Library
 * [x] NMOS/PMOS SPICE validation
 * [x] Inverter
 * [x] AND2X1
-* [ ] Additional standard cells
+* [x] Additional standard cells
 
 ### Standard-Cell Characterization
 
