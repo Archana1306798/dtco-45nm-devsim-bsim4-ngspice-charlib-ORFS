@@ -102,7 +102,7 @@ Liberty Library
 * [x] CharLib environment
 * [x] Standard-cell SPICE netlists
 * [x] CharLib configuration
-* [ ] Complete characterization run
+* [x] Complete characterization run
 * [ ] Final Liberty library validation
 
 ## Current Status
