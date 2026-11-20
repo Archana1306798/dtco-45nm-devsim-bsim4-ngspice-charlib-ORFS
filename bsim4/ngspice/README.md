@@ -56,8 +56,8 @@ The calibrated BSIM4 NMOS and PMOS compact models are used for circuit-level sim
 
 The model files are maintained in the `bsim4/` directory:
 
-- `bsim4/nmosfet/bsim4_nmos.model`
-- `bsim4/pmosfet/bsim4_pmos.model`
+- `bsim4/bsim4_nmos.model`
+- `bsim4/bsim4_pmos.model`
 
 The ngspice netlists reference these models for transistor-level simulations.
 
