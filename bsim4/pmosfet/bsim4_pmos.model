@@ -1,1 +1,49 @@
+.model pmos_devsim bsim4
++ type = -1                        ; PMOS device
++ version = 4.8
+
+* ==== Physical Parameters ====
++ tox = 4.5e-10                       ; Same oxide thickness
++ u0 = 200                         ; Hole mobility
++ vsat = 9.2e6                     ; Saturation velocity (can be similar to NMOS)
++ vth0 = -0.10535                    ; PMOS threshold voltage (same mag, neg sign)
++ k1 = -0.5                       ; Body effect coefficient (sign adjusted)
++ k2 = 0.03                         ; Usually positive for PMOS (verify by fit)
++ gamma1 = 0.5                     ; Keep same initially unless extraction differs
++ eta0 = 0.268617                      ; DIBL effect (re-fit from PMOS Id-Vds)
++ nfactor = 2.275                  ; Subthreshold factor (re-fit or estimate)
++ lint = 0                         ; Same unless geometry differs
+
+* ==== Geometry ====
++ w = 9.0e-8                         ; Same width
++ l = 4.5e-8                          ; Same length
+
+* ==== Capacitance ====
++ cgso = 0                  ; Same unless extracted differently
++ cgdo = 0
++ cgbo = 0
+
+* ==== Resistive Elements ====
++ rsh = 693.6                          ; Same sheet resistance (may differ by layout)
++ rdsw = 62.43
+
+* ==== Short Channel Effects ====
++ prwg = -0.7774
++ prwb = 0.586
++ w0 = 2.5e-7
++ dwg = 0.03
++ dwb = 0.03
++ pclm = 1.75
++ pdiblc1 = 0.280694
++ pdiblc2 = 0.02   ;orbitarary I took
++ drout = 1.5
+
+* ==== Threshold and Mismatch ====
++ deltavth = -0.26862
+
+* ==== Models ====
++ capmod = 2
++ mobmod = 2
++ noimod = 1
++ tnom = 27                     ; Celcius
 
