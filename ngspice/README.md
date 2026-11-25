@@ -26,10 +26,10 @@ The primary objective is to validate the compact models and evaluate the electri
 ```text
 ngspice/
 ├── README.md
-├── device_validation/
-│   ├── nmos/
-│   ├── pmos/
-├── basic_circuits/
+├── bsim4/
+│   ├── bsim4_nmos.model
+│   ├── bsim4_pmos.model
+├── standard_cells/
 │   ├── inverter/
 │   ├── nand/
 │   ├── nor/
@@ -42,13 +42,9 @@ ngspice/
 |   |__ and-or-inverter/
 |   |__ adder/
 |   |__ flipflops/
-├── testbenches/
-│   ├── dc/
-│   ├── transient/
 ├── scripts/
 └── results/
-    ├── device_validation/
-    ├── basic_circuits/
+    ├── csv_files/
     ├── plots/
 ```
 
