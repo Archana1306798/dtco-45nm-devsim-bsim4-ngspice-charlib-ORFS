@@ -1,1 +1,36 @@
+.model nmos_devsim nmos 
++ level=14 
++ version=4.81
++ toxe = 4.5e-10                       ; oxide thickness (from your setup, adjust if different)
++ toxp = 4.5e-10
++ toxm = 4.5e-10
++ u0 = 400                         ; low-field mobility (cm^2/Vs), rough default, adjust if known
++ vsat = 8e6                     ; saturation velocity (cm/s), typical for NMOS
++ vth0 = 0.4499                    ; threshold voltage (from your extraction)
++ k1 = 0.5                        ;body effect coefficient (typical value)
++ k2 = -0.03                        ; secondary body effect coefficient
++ eta0 = 1.1569                    ; DIBL coefficient
++ nfactor = 2.13                   ; subthreshold slope factor
++ lint = 0                         ; lateral diffusion
++ w = 9.0e-8                     ; width 
++ l = 4.5e-8                       ; length 
++ cgso = 0                     ; gate-source overlap capacitance (F)
++ cgdo = 0                    ; gate-drain overlap capacitance (F)
++ cgbo = 0                   ; gate-bulk overlap capacitance (F)------------------
++ rsh = 346.8                          ; sheet resistance (ohm/sq)
++ rdsw = 31.215                      ; source/drain resistance
++ prwg = 0.03                       ; channel-width modulation
++ prwb = 0.396                       ; body-bias effect on prwg
++ w0 = 2.5e-7                       ; critical width
++ dwg = 0.005
++ dwb = 0.005
++ pclm = 1.0546                      ; channel length modulation
++ pdiblc1 = 0.389238                  ; ------------------------------------
++ pdiblc2 = 147.37
++ drout = 0.8
++ capmod = 2                      ; capacitance model
++ mobmod = 2                      ; mobility degradation model
++ tnom = 27
+
+
 
