@@ -103,11 +103,11 @@ Liberty Library
 * [x] Standard-cell SPICE netlists
 * [x] CharLib configuration
 * [x] Complete characterization run
-* [ ] Final Liberty library validation
+* [ ] Connect the library to ORFS
 
 ## Current Status
 
-The standard-cell characterization stage is currently in progress.
+The liberty file is generated. Next is to connect the generated standard-cell library to an actual digital implementation flow using OpenROAD.
 
 The repository will be updated with the final characterization results after the current CharLib run is completed and verified.
 
