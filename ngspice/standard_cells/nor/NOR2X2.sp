@@ -1,0 +1,38 @@
+* NOR gate using BSIM4 NMOS and PMOS
+
+.include '../bsim4/bsim4_nmos.model'
+.include '../bsim4/bsim4_pmos.model'
+
+VDD VDD 0 1.0
+VSS VSS 0 0
+
+VA A 0 PULSE(0 1 0n 100p 100p 400n 800n)
+VB B 0 PULSE(0 1 0n 100p 100p 200n 400n)
+
+* PMOS pull-up (series)
+MP1 Y A N1 VDD pmos_devsim W=180n L=45n
+MP2 N1 B VDD VDD pmos_devsim W=180n L=45n
+
+* NMOS pull-down (parallel)
+MN1 Y A VSS VSS nmos_devsim W=180n L=45n
+MN2 Y B VSS VSS nmos_devsim W=180n L=45n
+
+* Load
+Cload Y 0 0.5f
+
+.control
+
+set wr_singlescale
+set wr_vecnames
+
+tran 5p 5u
+
+wrdata results/NOR2X2_transient.dat v(A) v(B) v(Y)
+
+*plot v(A) v(B) v(Y)
+plot v(A)
+plot v(B)
+plot v(Y)
+.endc
+
+
