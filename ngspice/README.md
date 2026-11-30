@@ -110,6 +110,8 @@ The results may include:
 
 These results provide the basis for validating the circuit behaviour of the custom 45 nm technology.
 
+Note: Since CSV abd DAT files are too large, only first 100 lines are uploaded.
+
 ## 9. Integration with the DTCO Flow
 
 ngspice acts as the circuit-level simulation stage in the DTCO workflow.
