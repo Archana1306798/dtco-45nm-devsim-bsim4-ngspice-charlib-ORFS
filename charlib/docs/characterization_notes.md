@@ -63,15 +63,33 @@ The library contains combinational, sequential and arithmetic standard cells.
 The following cells were included in the characterization setup:
 
 - INVX1
-- BUF2X
-- BUF4X
+- INVX2
+- INVX4
+- INVX6
+- BUFX1
+- BUFX2
+- BUFX4
+- CLKBU1
+- CLKBUF2
+- CLKBUF3
 - AND2X1
 - OR2X1
+- OR2X2
 - NAND2X1
+- NAND2X2
+- NAND2X3
 - NAND3X1
+- NAND3X2
+- NOR2X1
+- NOR2X2
+- NOR2X3
+- NOR3X1
+- NOR3X2
 - MUX2X1
 - OAI21X1
 - OAI22X1
+- AOI21X1
+- AOI22X1
 
 ### 4.2 Sequential Cells
 
@@ -84,6 +102,7 @@ The sequential characterization setup includes:
 ### 4.3 Arithmetic Cells
 
 - FAX1 – Full Adder
+- HAX1 - Half Adder
 
 ---
 
@@ -168,36 +187,8 @@ These warnings were monitored while debugging the affected cells.
 
 Certain complex combinational cells, including NAND3X1, MUX2X1, OAI21X1 and OAI22X1, required additional investigation when characterization did not complete successfully.
 
----
 
-## 8. Characterization Results and Status
-
-The generated Liberty file is:
-
-`custom_45.lib`
-
-The characterization status should be maintained based on the actual execution results.
-
-| Cell | Status | Remarks |
-|---|---|---|
-| AND2X1 | Completed | Liberty characterization generated |
-| INVX1 | To be verified | Check final characterization output |
-| OR2X1 | To be verified | Check final characterization output |
-| NAND2X1 | Completed | Characterization successful |
-| NAND3X1 | To be verified | Additional investigation |
-| MUX2X1 | To be verified | Additional investigation |
-| OAI21X1 | To be verified | Additional investigation |
-| OAI22X1 | To be verified | Additional investigation |
-| DFFPOSX1 | Completed | Characterization successful |
-| DFFNEGX1 | Pending | IndexError encountered |
-| DFFSR | Incomplete | Metastability/boundary detection issue |
-| FAX1 | To be verified | Check final characterization output |
-
-**Note:** Update this table whenever a cell is successfully characterized or re-characterized. A cell should only be marked Completed after verifying its generated Liberty entry and characterization data.
-
----
-
-## 9. Generated Outputs
+## 8. Generated Outputs
 
 The primary characterization output is:
 
@@ -214,7 +205,7 @@ These files are maintained in the results directory.
 
 ---
 
-## 10. Future Work
+## 9. Future Work
 
 The following activities are planned:
 
@@ -229,7 +220,7 @@ The following activities are planned:
 
 ---
 
-## 11. Research Significance
+## 10. Research Significance
 
 This characterization stage establishes the connection between transistor-level compact models and standard-cell-level timing and power performance.
 
