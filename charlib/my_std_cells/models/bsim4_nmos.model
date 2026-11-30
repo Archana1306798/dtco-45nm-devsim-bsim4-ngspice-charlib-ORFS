@@ -1,1 +1,35 @@
+.model nmos_devsim nmos 
++ level=14 
++ version=4.81
++ toxe = 1.25e-009 	;4.5e-10                       
++ toxp = 1e-009    	;4.5e-10
++ toxm = 1.25e-009	;4.5e-10
++ u0 = 0.04                         
++ vsat = 170000		;8e6                     
++ vth0 = 0.4499                    
++ k1 = 0.4                        
++ k2 = 0                        
++ eta0 = 0.0055		;1.1569                    
++ nfactor = 2.13                   
++ lint = 3.75e-009                        
++ w = 9.0e-8                      
++ l = 4.5e-8                       
++ cgso = 0                    
++ cgdo = 0                    
++ cgbo = 0                   
++ rsh = 5		;346.8                          
++ rdsw = 155		;31.215                      
++ prwg = 0.03                       
++ prwb = 0.396                       
++ w0 = 2.5e-006		;2.5e-7                       
++ dwg = 0.005
++ dwb = 0.005
++ pclm = 0.02		;1.0546                      
++ pdiblc1 = 0.001	;0.389238                 
++ pdiblc2 = 0.01	;147.37
++ drout = 0.5		;0.8
++ capmod = 2                     
++ mobmod = 0                     
++ tnom = 27
+
 
