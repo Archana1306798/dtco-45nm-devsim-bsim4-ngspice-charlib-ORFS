@@ -45,10 +45,6 @@ charlib/
 │       │
 │       ├── results/
 │       │   ├── custom_45.lib
-│       │   ├── logs/
-│       │   └── reports/
-│       │
-│       └── scripts/
 │
 └── docs/
     └── characterization_notes.md
@@ -71,15 +67,24 @@ The standard-cell characterization follows these steps:
 The characterization setup includes the following cell categories:
 
 **Combinational Cells**
-- Inverter (INVX1)
-- Buffer (BUF2X, BUF4X)
+- Inverters (INVX1, INVX2, INVX4, INVX6)
+- Buffers (BUFX1, BUFX2, BUFX4)
+- CLKBUF1
+- CLKBUF2
+- CLKBUF3
 - AND2X1
-- OR2X1
-- NAND2X1
-- NAND3X1
+- OR (2X1, 2X2)
+- NAND (2X1, 2X2, 2X3)
+- NAND (3X1, 3X2)
+- NOR (2X1, 2X2, 2X3)
+- NOR (3X1, 3X2)
 - MUX2X1
 - OAI21X1
 - OAI22X1
+- AOI21X1
+- AOI22X1
+- XOR2X1
+- XNOR2X1
 
 **Sequential Cells**
 - Positive-edge-triggered D Flip-Flop (DFFPOSX1)
@@ -88,6 +93,7 @@ The characterization setup includes the following cell categories:
 
 **Arithmetic Cells**
 - Full Adder (FAX1)
+- Half Adder (HAX1)
 
 ## Configuration
 
