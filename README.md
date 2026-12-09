@@ -103,7 +103,7 @@ Liberty Library
 * [x] Standard-cell SPICE netlists
 * [x] CharLib configuration
 * [x] Complete characterization run
-* [ ] Connect the library to ORFS
+* [x] Connect the library to ORFS
 
 ## Current Status
 
