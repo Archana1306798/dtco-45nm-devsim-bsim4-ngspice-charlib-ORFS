@@ -56,6 +56,8 @@ Liberty Library
 | BSIM4   | Compact transistor modeling                    |
 | ngspice | SPICE circuit simulation                       |
 | CharLib | Standard-cell characterization                 |
+| LibreCell| Generating GDS                                |
+| KLayout | Verification                                   |
 | Python  | Simulation and parameter-extraction automation |
 | Docker  | Reproducible simulation environment            |
 | ORFS    | RTL to GDSII                                   |
